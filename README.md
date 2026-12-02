@@ -122,6 +122,6 @@ HCLT 2026 (한글 및 한국어 정보처리 학술대회) : Oral 발표
 |---|---|
 | **현진명** | 공모전 팀장, 논문 1 & 2 공저자 &nbsp; [![GitHub](https://img.shields.io/badge/-Kid7ho-181717?logo=github&logoColor=white)](https://github.com/Kid7ho) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imjimmy03) |
 | 곽나연 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
-| 이강원 | 논문 1 제1저자, 논문 2 공저자, 공모전 봉사 지원 |
+| 이강원 | 논문 1 공동 제1저자, 논문 2 공저자, 공모전 봉사 지원 |
 | 이현준 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
-| 최윤혁 | 논문 2 제1저자, 논문 1 공저자, 공모전 봉사 지원 |
+| 최윤혁 | 논문 2 제1저자, 논문 1 공동 제1저자, 공모전 봉사 지원 |
