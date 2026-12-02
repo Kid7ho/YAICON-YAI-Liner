@@ -8,8 +8,6 @@
 
 [![공모전](https://img.shields.io/badge/공모전-경기도자원봉사센터_이사장상-7C3AED?style=for-the-badge)](https://github.com/Kid7ho/yai_ai_health_check) [![논문 1](https://img.shields.io/badge/논문_1-한국_인공지능_학술대회_Oral-111111?style=for-the-badge)](https://github.com/Riverwon2/koreaai-Liner) [![논문 2](https://img.shields.io/badge/논문_2-HCLT_2026_Oral-111111?style=for-the-badge)](https://github.com/choiyh592/How_You_Mark_It_Matters)
 
-<img src="assets/cover.jpg" width="90%" alt="YAICON 최종 발표 표지: 산업과 연구를 잇다">
-
 </div>
 
 ---
@@ -23,13 +21,9 @@
 [Liner](https://liner.com)는 학술 논문을 근거로 답하는 AI 검색 서비스입니다. 이번 학기 Liner는 저희에게 새로 개발한 **Liner API**(논문 검색 · 검색 에이전트 · 언어 모델)로 쓰임새를 만들어 달라고 요청했습니다.
 저희의 고민은 **"학술 근거를 정확히 찾아 준다는 이 강점을 어디에, 어떻게 쓸까"** 였고, 산업과 연구 **두 분야를 모두** 해 보기로 했습니다.
 
-<p align="center"><img src="assets/two-tracks.jpg" width="90%" alt="산업(공모전)과 연구(학술대회) 두 갈래"></p>
-
 ---
 
 ## 🏆 최종 결과 한눈에
-
-<p align="center"><img src="assets/results.jpg" width="90%" alt="최종 결과: 이사장상, 42.2% → 93.3%, 53%"></p>
 
 | | 프로젝트 | 무대 | 결과 | 한 줄로 |
 |:---:|---|---|---|---|
@@ -40,8 +34,6 @@
 ---
 
 ## 🔗 산업의 질문이 연구가 되고, 연구의 답이 서비스를 바꾸다
-
-<p align="center"><img src="assets/flow.jpg" width="90%" alt="한 학기 흐름: 산업과 연구가 서로 질문과 답을 주고받은 과정"></p>
 
 1. **두 갈래로 시작** 어르신 건강정보 확인 서비스(산업)와, 권위를 내세우면 AI가 넘어가는지 보는 실험(연구)이 따로 출발했습니다.
 2. **산업의 질문, 연구의 답** 공모전 본선을 준비하다 TV 속 의사가 사실은 제품을 홍보하던 '쇼닥터' 기사를 봤습니다. 논문 1의 '관계자' 권위 단서와 같은 문제였습니다.
@@ -97,8 +89,6 @@ HCLT 2026 (한글 및 한국어 정보처리 학술대회) · Oral 발표
 ---
 
 ## 💡 한 학기를 관통하는 메시지
-
-<p align="center"><img src="assets/message.jpg" width="90%" alt="메시지: 현장의 질문이 연구가 되었고, 연구의 답이 다시 서비스를 바꿨습니다"></p>
 
 > 상품이 산업에서만 나오는 게 아니고, 연구가 책상에서만 진행되는 게 아닙니다.
 > **현장의 질문이 연구가 되었고, 연구의 답이 다시 서비스를 바꿨습니다.**
