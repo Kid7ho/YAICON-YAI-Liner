@@ -120,7 +120,7 @@ HCLT 2026 (한글 및 한국어 정보처리 학술대회) : Oral 발표
 
 | 이름 | 역할 |
 |---|---|
-| **현진명** | 공모전 팀장, 논문 1 & 2 공저자 &nbsp; [![GitHub](https://img.shields.io/badge/-Kid7ho-181717?logo=github&logoColor=white)](https://github.com/Kid7ho) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imjimmy03) |
+| **현진명** | 공모전 팀장, 논문 1 & 2 공저자 &nbsp; [![GitHub](https://img.shields.io/badge/-Kid7ho-181717?logo=github&logoColor=white)](https://kid7ho.github.io/) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imjimmy03) |
 | 곽나연 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
 | 이강원 | 논문 1 공동 제1저자, 논문 2 공저자, 공모전 봉사 지원 |
 | 이현준 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
