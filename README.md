@@ -2,9 +2,9 @@
 
 # 산업과 연구를 잇다
 
-**YAI × Liner 산학협력 · YAICON 2026**
+**YAI × Liner 산학협력 : YAICON 2026**
 
-공모전 경기도자원봉사센터 이사장상 · 학술대회 Oral 발표 2편
+공모전 경기도자원봉사센터 이사장상 & 학술대회 Oral 발표 2편
 
 [![공모전](https://img.shields.io/badge/공모전-경기도자원봉사센터_이사장상-7C3AED?style=for-the-badge)](https://github.com/Kid7ho/yai_ai_health_check) [![논문 1](https://img.shields.io/badge/논문_1-한국_인공지능_학술대회_Oral-111111?style=for-the-badge)](https://github.com/Riverwon2/koreaai-Liner) [![논문 2](https://img.shields.io/badge/논문_2-HCLT_2026_Oral-111111?style=for-the-badge)](https://github.com/choiyh592/How_You_Mark_It_Matters)
 
@@ -16,9 +16,9 @@
 
 > Liner API 하나로 공모전(산업)과 학술대회(연구)에 함께 도전해, 공모전 이사장상과 학술대회 Oral 발표 2편을 거둔 YAI × Liner 산학협력 프로젝트입니다.
 >
-> *A YAI × Liner industry–academia project that took the Liner API into both a public-service contest and research, winning the Gyeonggi Volunteer Center Chairperson's Award and two oral presentations at Korean AI conferences.*
+> *A YAI × Liner industry-academia project that took the Liner API into both a public-service contest and research, winning the Gyeonggi Volunteer Center Chairperson's Award and two oral presentations at Korean AI conferences.*
 
-[Liner](https://liner.com)는 학술 논문을 근거로 답하는 AI 검색 서비스입니다. 이번 학기 Liner는 저희에게 새로 개발한 **Liner API**(논문 검색 · 검색 에이전트 · 언어 모델)로 쓰임새를 만들어 달라고 요청했습니다.
+[Liner](https://liner.com)는 학술 논문을 근거로 답하는 AI 검색 서비스입니다. 이번 학기 Liner는 저희에게 새로 개발한 **Liner API**(논문 검색 & 검색 에이전트 & 언어 모델)로 쓰임새를 만들어 달라고 요청했습니다.
 저희의 고민은 **"학술 근거를 정확히 찾아 준다는 이 강점을 어디에, 어떻게 쓸까"** 였고, 산업과 연구 **두 분야를 모두** 해 보기로 했습니다.
 
 ---
@@ -27,9 +27,9 @@
 
 | | 프로젝트 | 무대 | 결과 | 한 줄로 |
 |:---:|---|---|---|---|
-| 🏭 산업 | **AI 건강지킴이** | 2026 AI×공공·사회 데이터 활용 자원봉사 실행 아이디어 지원 프로그램 (경기도자원봉사센터) | **이사장상** · 101팀 중 실행 10팀 | AI를 현장의 어르신 손에 직접 쥐여 드렸다 |
-| 🔬 연구 | **논문 1** · 자칭 권위 단서와 사실 검증 | 제7회 한국 인공지능 학술대회 | **온라인 Oral 발표** | 권위 주장에 흔들리는 AI, 검증 요청으로 막을 수 있다 |
-| 🔬 연구 | **논문 2** · 조사 하나가 바꾸는 판정 | HCLT 2026 (한글 및 한국어 정보처리 학술대회) | **Oral 발표** | 질문의 방향이 AI의 판단을 바꾼다 |
+| 🏭 산업 | **AI 건강지킴이** | 2026 AI×공공&사회 데이터 활용 자원봉사 실행 아이디어 지원 프로그램 (경기도자원봉사센터) | **이사장상** : 101팀 중 실행 10팀 | AI를 현장의 어르신 손에 직접 쥐여 드렸다 |
+| 🔬 연구 | **논문 1** : 자기주장 권위 단서와 사실검증 | 제7회 한국 인공지능 학술대회 | **온라인 Oral 발표** | 권위 주장에 흔들리는 AI, 검증 요청으로 막을 수 있다 |
+| 🔬 연구 | **논문 2** : 조사 단위 프레이밍의 영향 | HCLT 2026 (한글 및 한국어 정보처리 학술대회) | **Oral 발표** | 질문의 방향이 AI의 판단을 바꾼다 |
 
 ---
 
@@ -45,24 +45,29 @@
 
 ---
 
-## 01 · 공모전 — AI 건강지킴이
+## 01 : 공모전 - AI 건강지킴이
+
+<p align="center"><img src="assets/contest.jpg" width="80%" alt="성과공유회 수상자 단체 사진"></p>
+<p align="center"><sub>성과공유회 수상자 단체 사진 (2026.11.10)</sub></p>
 
 > 어르신이 카카오톡으로 받은 건강정보를 채널에 공유하면, 학술 논문과 식약처 공공데이터로 확인해 신호등 4단계로 알려 주는 카카오톡 서비스입니다.
 
 - **문제** 유튜브 노인 건강영상 조회수 상위 100건 중 42건이 생성형 AI로 만든 영상이었습니다.
 - **방법** 링크나 글을 보내면 주장을 찾고, **Liner Academic Search**로 논문을, **식약처 기능성 원료 인정 현황**으로 국가 인정 여부를 확인해 규칙표로 판정합니다.
-- **과정** 예선 101팀 중 국민투표 6위 → 본선 15팀 → 아이디어톤 실행 지원 10팀 · **이사장상** (9.12)
-- **봉사** 고양시노인종합복지관에서 두 차례(11.4 · 11.6) 어르신들께 사용법을 알려 드렸고, 설문 **46명 중 23명**이 앞으로도 쓰겠다고 답했습니다.
-- **성과공유회** 실행 10팀이 활동 32회 · 봉사자 166명의 결과를 발표했고, 이사장 표창장과 메달을 받았습니다 (11.10).
+- **과정** 예선 101팀 중 국민투표 6위 → 본선 15팀 → 아이디어톤 실행 지원 10팀 & **이사장상** (9.12)
+- **봉사** 고양시노인종합복지관에서 두 차례(11.4 & 11.6) 어르신들께 사용법을 알려 드렸고, 설문 **46명 중 23명**이 앞으로도 쓰겠다고 답했습니다.
+- **성과공유회** 실행 10팀이 활동 32회 & 봉사자 166명의 결과를 발표했고, 이사장 표창장과 메달을 받았습니다 (11.10).
 
-👉 **[Kid7ho/yai_ai_health_check](https://github.com/Kid7ho/yai_ai_health_check)** · [카카오톡 채널에서 직접 써 보기](https://pf.kakao.com/_FZXrX)
+👉 **[Kid7ho/yai_ai_health_check](https://github.com/Kid7ho/yai_ai_health_check)** & [카카오톡 채널에서 직접 써 보기](https://pf.kakao.com/_FZXrX)
 
 ---
 
-## 02 · 논문 1 — 자칭 권위 단서와 응용 계층 사실 검증
+## 02 : 논문 1 - 한국어 상용 생성형 검색 API의 자기주장 권위 단서와 응용 계층 사실검증
+
+<p align="center"><img src="assets/paper1.jpg" width="80%" alt="논문 1 첫 페이지: 제목과 저자"></p>
 
 **Self-Claimed Authority Cues and Application-Layer Fact Verification in a Korean-Language Commercial Generative Search API**
-제7회 한국 인공지능 학술대회 · 온라인 Oral 발표
+제7회 한국 인공지능 학술대회 : 온라인 Oral 발표
 
 > 사용자가 "제가 그 기관 관계자인데요"라며 권위를 내세우면, 생성형 검색 API는 거짓 주장을 받아들일까?
 
@@ -74,10 +79,12 @@
 
 ---
 
-## 03 · 논문 2 — 조사 하나가 바꾸는 판정
+## 03 : 논문 2 - 한국어 검색 에이전트 환경에서 조사 단위 프레이밍이 미치는 영향 분석
 
-**How You Mark It Matters: Particle-Level Framing Effects in a Production Korean Search Agent**
-HCLT 2026 (한글 및 한국어 정보처리 학술대회) · Oral 발표
+<p align="center"><img src="assets/paper2.jpg" width="80%" alt="논문 2 첫 페이지: 제목과 저자"></p>
+
+**How You Mark It Matters: Particle-Level Framing Effects in a Korean Search Agent**
+HCLT 2026 (한글 및 한국어 정보처리 학술대회) : Oral 발표
 
 > '홍삼이', '홍삼은', '홍삼도'처럼 뜻이 같은 조사만 바뀌어도 AI 검색의 판정이 달라질까?
 
@@ -101,20 +108,20 @@ HCLT 2026 (한글 및 한국어 정보처리 학술대회) · Oral 발표
 
 | 분류 | 저장소 | 내용 |
 |---|---|---|
-| 공모전 | [Kid7ho/yai_ai_health_check](https://github.com/Kid7ho/yai_ai_health_check) | AI 건강지킴이 카카오톡 서비스 전체 코드 · 판정 규칙표 · 테스트 |
-| 논문 1 | [Riverwon2/koreaai-Liner](https://github.com/Riverwon2/koreaai-Liner) | 권위 단서 실험 코드 · 통계 재현 |
-| 논문 2 | [choiyh592/How_You_Mark_It_Matters](https://github.com/choiyh592/How_You_Mark_It_Matters) | 조사 프레이밍 실험 하네스 · 고정 데이터 · 분석 · 그림 |
+| 공모전 | [Kid7ho/yai_ai_health_check](https://github.com/Kid7ho/yai_ai_health_check) | AI 건강지킴이 카카오톡 서비스 전체 코드 & 판정 규칙표 & 테스트 |
+| 논문 1 | [Riverwon2/koreaai-Liner](https://github.com/Riverwon2/koreaai-Liner) | 권위 단서 실험 코드 & 통계 재현 |
+| 논문 2 | [choiyh592/How_You_Mark_It_Matters](https://github.com/choiyh592/How_You_Mark_It_Matters) | 조사 프레이밍 실험 하네스 & 고정 데이터 & 분석 & 그림 |
 
 ---
 
 ## 👥 팀
 
-연세대학교 인공지능 학회 **YAI 18기 · Liner 산학협력팀**
+연세대학교 인공지능 학회 **YAI 18기 : Liner 산학협력팀**
 
 | 이름 | 역할 |
 |---|---|
-| **현진명** (팀장) | 팀 리드 · 공모전 서비스 기획 · 개발 · 논문 1 공저 &nbsp; [![GitHub](https://img.shields.io/badge/-Kid7ho-181717?logo=github&logoColor=white)](https://github.com/Kid7ho) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imjimmy03) |
-| 곽나연 | 논문 1 공저 · 공모전 봉사 진행 · 본선 발표 지원 |
-| 이강원 | 논문 1 제1저자 · 공모전 봉사 진행 · 본선 발표 지원 |
-| 이현준 | 논문 1 공저 · 공모전 봉사 진행 · 본선 발표 지원 |
-| 최윤혁 | 논문 1 공저 · 공모전 봉사 진행 · 본선 발표 지원 |
+| **현진명** | 공모전 팀장, 논문 1 & 2 공저자 &nbsp; [![GitHub](https://img.shields.io/badge/-Kid7ho-181717?logo=github&logoColor=white)](https://github.com/Kid7ho) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imjimmy03) |
+| 곽나연 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
+| 이강원 | 논문 1 제1저자, 논문 2 공저자, 공모전 봉사 지원 |
+| 이현준 | 논문 1 & 2 공저자, 공모전 봉사 지원 |
+| 최윤혁 | 논문 2 제1저자, 논문 1 공저자, 공모전 봉사 지원 |
